@@ -29,7 +29,7 @@ docker compose build --no-cache
 
 CI runs the `test` and `container` checks on pull requests, including drafts, and
 pushes to `main`. New commits cancel obsolete CI runs for the same pull request;
-`main` runs remain independent. The container check uses the runner's bundled
+`main` runs remain independent. Changes that touch only Markdown skip CI and Pages. The container check uses the runner's bundled
 Docker builder without a layer cache. Pages deployments keep their separate
 non-cancelling queue.
 
